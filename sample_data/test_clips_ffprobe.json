@@ -1,0 +1,49 @@
+{
+  "cfr": {
+    "file": "test_cfr_30000_1001.mp4",
+    "size_bytes": 2133591,
+    "codec": "h264",
+    "width": 640,
+    "height": 360,
+    "r_frame_rate": "30000/1001",
+    "avg_frame_rate": "30000/1001",
+    "time_base": "1/30000",
+    "frame_count": 450,
+    "duration_seconds": 15.015,
+    "distinct_gap_count": 1,
+    "gap_histogram_ticks": {
+      "1001": 449
+    },
+    "min_gap_ms": 33.367,
+    "max_gap_ms": 33.367,
+    "is_variable_frame_rate": false
+  },
+  "vfr": {
+    "file": "test_vfr.mp4",
+    "size_bytes": 1474607,
+    "codec": "h264",
+    "width": 640,
+    "height": 360,
+    "r_frame_rate": "120/1",
+    "avg_frame_rate": "16600/997",
+    "time_base": "1/90000",
+    "frame_count": 249,
+    "duration_seconds": 14.955,
+    "distinct_gap_count": 10,
+    "gap_histogram_ticks": {
+      "3003": 75,
+      "3750": 59,
+      "6000": 37,
+      "6006": 25,
+      "7500": 20,
+      "9009": 7,
+      "11250": 7,
+      "12000": 14,
+      "12012": 1,
+      "18000": 3
+    },
+    "min_gap_ms": 33.367,
+    "max_gap_ms": 200.0,
+    "is_variable_frame_rate": true
+  }
+}

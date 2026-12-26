@@ -1,0 +1,441 @@
+{
+  "generated_at": "2026-12-24T06:25:53+00:00",
+  "seed": 2026,
+  "browser": "chromium 159.0.8154.112 (headless), Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+  "clips": [
+    {
+      "clip": "30000/1001 fps",
+      "video_id": 1,
+      "seek_lab": {
+        "video": "test_cfr_30000_1001.mp4",
+        "frame_rate_mode": "cfr",
+        "seed": 2026,
+        "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+        "strategies": {
+          "index_over_fps": {
+            "formula": "currentTime = n / average_fps",
+            "correct": 17,
+            "offByOne": 3,
+            "offByMore": 0
+          },
+          "exact_pts": {
+            "formula": "currentTime = pts[n] \u00d7 time_base",
+            "correct": 17,
+            "offByOne": 3,
+            "offByMore": 0
+          },
+          "mid_frame": {
+            "formula": "currentTime = (t[n] + t[n+1]) / 2",
+            "correct": 20,
+            "offByOne": 0,
+            "offByMore": 0
+          }
+        },
+        "indexed_frames": {
+          "correct": 20,
+          "offByOne": 0,
+          "offByMore": 0
+        },
+        "jumps": [
+          {
+            "requested": 53,
+            "shown": {
+              "index_over_fps": 53,
+              "exact_pts": 53,
+              "mid_frame": 53
+            },
+            "indexed": 53
+          },
+          {
+            "requested": 332,
+            "shown": {
+              "index_over_fps": 332,
+              "exact_pts": 332,
+              "mid_frame": 332
+            },
+            "indexed": 332
+          },
+          {
+            "requested": 319,
+            "shown": {
+              "index_over_fps": 318,
+              "exact_pts": 318,
+              "mid_frame": 319
+            },
+            "indexed": 319
+          },
+          {
+            "requested": 164,
+            "shown": {
+              "index_over_fps": 164,
+              "exact_pts": 164,
+              "mid_frame": 164
+            },
+            "indexed": 164
+          },
+          {
+            "requested": 308,
+            "shown": {
+              "index_over_fps": 308,
+              "exact_pts": 308,
+              "mid_frame": 308
+            },
+            "indexed": 308
+          },
+          {
+            "requested": 61,
+            "shown": {
+              "index_over_fps": 60,
+              "exact_pts": 60,
+              "mid_frame": 61
+            },
+            "indexed": 61
+          },
+          {
+            "requested": 263,
+            "shown": {
+              "index_over_fps": 263,
+              "exact_pts": 263,
+              "mid_frame": 263
+            },
+            "indexed": 263
+          },
+          {
+            "requested": 432,
+            "shown": {
+              "index_over_fps": 432,
+              "exact_pts": 432,
+              "mid_frame": 432
+            },
+            "indexed": 432
+          },
+          {
+            "requested": 398,
+            "shown": {
+              "index_over_fps": 398,
+              "exact_pts": 398,
+              "mid_frame": 398
+            },
+            "indexed": 398
+          },
+          {
+            "requested": 281,
+            "shown": {
+              "index_over_fps": 281,
+              "exact_pts": 281,
+              "mid_frame": 281
+            },
+            "indexed": 281
+          },
+          {
+            "requested": 285,
+            "shown": {
+              "index_over_fps": 285,
+              "exact_pts": 285,
+              "mid_frame": 285
+            },
+            "indexed": 285
+          },
+          {
+            "requested": 258,
+            "shown": {
+              "index_over_fps": 258,
+              "exact_pts": 258,
+              "mid_frame": 258
+            },
+            "indexed": 258
+          },
+          {
+            "requested": 216,
+            "shown": {
+              "index_over_fps": 216,
+              "exact_pts": 216,
+              "mid_frame": 216
+            },
+            "indexed": 216
+          },
+          {
+            "requested": 449,
+            "shown": {
+              "index_over_fps": 449,
+              "exact_pts": 449,
+              "mid_frame": 449
+            },
+            "indexed": 449
+          },
+          {
+            "requested": 115,
+            "shown": {
+              "index_over_fps": 114,
+              "exact_pts": 114,
+              "mid_frame": 115
+            },
+            "indexed": 115
+          },
+          {
+            "requested": 0,
+            "shown": {
+              "index_over_fps": 0,
+              "exact_pts": 0,
+              "mid_frame": 0
+            },
+            "indexed": 0
+          },
+          {
+            "requested": 441,
+            "shown": {
+              "index_over_fps": 441,
+              "exact_pts": 441,
+              "mid_frame": 441
+            },
+            "indexed": 441
+          },
+          {
+            "requested": 402,
+            "shown": {
+              "index_over_fps": 402,
+              "exact_pts": 402,
+              "mid_frame": 402
+            },
+            "indexed": 402
+          },
+          {
+            "requested": 375,
+            "shown": {
+              "index_over_fps": 375,
+              "exact_pts": 375,
+              "mid_frame": 375
+            },
+            "indexed": 375
+          },
+          {
+            "requested": 294,
+            "shown": {
+              "index_over_fps": 294,
+              "exact_pts": 294,
+              "mid_frame": 294
+            },
+            "indexed": 294
+          }
+        ]
+      }
+    },
+    {
+      "clip": "Variable frame rate",
+      "video_id": 2,
+      "seek_lab": {
+        "video": "test_vfr.mp4",
+        "frame_rate_mode": "vfr",
+        "seed": 2026,
+        "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+        "strategies": {
+          "index_over_fps": {
+            "formula": "currentTime = n / average_fps",
+            "correct": 2,
+            "offByOne": 3,
+            "offByMore": 15
+          },
+          "exact_pts": {
+            "formula": "currentTime = pts[n] \u00d7 time_base",
+            "correct": 14,
+            "offByOne": 6,
+            "offByMore": 0
+          },
+          "mid_frame": {
+            "formula": "currentTime = (t[n] + t[n+1]) / 2",
+            "correct": 20,
+            "offByOne": 0,
+            "offByMore": 0
+          }
+        },
+        "indexed_frames": {
+          "correct": 20,
+          "offByOne": 0,
+          "offByMore": 0
+        },
+        "jumps": [
+          {
+            "requested": 221,
+            "shown": {
+              "index_over_fps": 229,
+              "exact_pts": 221,
+              "mid_frame": 221
+            },
+            "indexed": 221
+          },
+          {
+            "requested": 132,
+            "shown": {
+              "index_over_fps": 148,
+              "exact_pts": 131,
+              "mid_frame": 132
+            },
+            "indexed": 132
+          },
+          {
+            "requested": 58,
+            "shown": {
+              "index_over_fps": 59,
+              "exact_pts": 58,
+              "mid_frame": 58
+            },
+            "indexed": 58
+          },
+          {
+            "requested": 82,
+            "shown": {
+              "index_over_fps": 84,
+              "exact_pts": 82,
+              "mid_frame": 82
+            },
+            "indexed": 82
+          },
+          {
+            "requested": 227,
+            "shown": {
+              "index_over_fps": 233,
+              "exact_pts": 226,
+              "mid_frame": 227
+            },
+            "indexed": 227
+          },
+          {
+            "requested": 31,
+            "shown": {
+              "index_over_fps": 33,
+              "exact_pts": 31,
+              "mid_frame": 31
+            },
+            "indexed": 31
+          },
+          {
+            "requested": 244,
+            "shown": {
+              "index_over_fps": 243,
+              "exact_pts": 243,
+              "mid_frame": 244
+            },
+            "indexed": 244
+          },
+          {
+            "requested": 201,
+            "shown": {
+              "index_over_fps": 216,
+              "exact_pts": 201,
+              "mid_frame": 201
+            },
+            "indexed": 201
+          },
+          {
+            "requested": 141,
+            "shown": {
+              "index_over_fps": 161,
+              "exact_pts": 140,
+              "mid_frame": 141
+            },
+            "indexed": 141
+          },
+          {
+            "requested": 108,
+            "shown": {
+              "index_over_fps": 117,
+              "exact_pts": 107,
+              "mid_frame": 108
+            },
+            "indexed": 108
+          },
+          {
+            "requested": 230,
+            "shown": {
+              "index_over_fps": 235,
+              "exact_pts": 230,
+              "mid_frame": 230
+            },
+            "indexed": 230
+          },
+          {
+            "requested": 129,
+            "shown": {
+              "index_over_fps": 146,
+              "exact_pts": 129,
+              "mid_frame": 129
+            },
+            "indexed": 129
+          },
+          {
+            "requested": 154,
+            "shown": {
+              "index_over_fps": 177,
+              "exact_pts": 154,
+              "mid_frame": 154
+            },
+            "indexed": 154
+          },
+          {
+            "requested": 248,
+            "shown": {
+              "index_over_fps": 247,
+              "exact_pts": 248,
+              "mid_frame": 248
+            },
+            "indexed": 248
+          },
+          {
+            "requested": 27,
+            "shown": {
+              "index_over_fps": 27,
+              "exact_pts": 26,
+              "mid_frame": 27
+            },
+            "indexed": 27
+          },
+          {
+            "requested": 0,
+            "shown": {
+              "index_over_fps": 0,
+              "exact_pts": 0,
+              "mid_frame": 0
+            },
+            "indexed": 0
+          },
+          {
+            "requested": 166,
+            "shown": {
+              "index_over_fps": 193,
+              "exact_pts": 166,
+              "mid_frame": 166
+            },
+            "indexed": 166
+          },
+          {
+            "requested": 160,
+            "shown": {
+              "index_over_fps": 185,
+              "exact_pts": 160,
+              "mid_frame": 160
+            },
+            "indexed": 160
+          },
+          {
+            "requested": 147,
+            "shown": {
+              "index_over_fps": 168,
+              "exact_pts": 147,
+              "mid_frame": 147
+            },
+            "indexed": 147
+          },
+          {
+            "requested": 143,
+            "shown": {
+              "index_over_fps": 163,
+              "exact_pts": 143,
+              "mid_frame": 143
+            },
+            "indexed": 143
+          }
+        ]
+      }
+    }
+  ]
+}

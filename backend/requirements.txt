@@ -1,0 +1,11 @@
+# Runtime dependencies, pinned for reproducible builds.
+fastapi==0.168.4
+uvicorn==0.54.0
+sqlalchemy==2.1.10
+alembic==1.20.1
+psycopg[binary]==3.3.11
+pydantic==2.13.5
+pydantic-settings==2.16.4
+python-multipart==0.0.32
+numpy==2.5.3
+opencv-python-headless==5.0.0.93

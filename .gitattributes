@@ -1,0 +1,7 @@
+# Shell scripts and configs must keep LF line endings even on Windows,
+# otherwise the container cannot run backend/entrypoint.sh.
+* text=auto eol=lf
+*.mp4 binary
+*.png binary
+*.jpg binary
+*.woff2 binary

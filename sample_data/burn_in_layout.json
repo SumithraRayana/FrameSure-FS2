@@ -1,0 +1,10 @@
+{
+  "digit_count": 4,
+  "cell_width": 32,
+  "cell_height": 48,
+  "first_cell_x": 132,
+  "cell_y": 8,
+  "frame_width": 640,
+  "frame_height": 360,
+  "templates_file": "digit_templates.png"
+}

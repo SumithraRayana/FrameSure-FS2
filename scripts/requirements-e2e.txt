@@ -1,0 +1,3 @@
+# Only for scripts/verify_browser_accuracy.py (run on the host, not in Docker).
+-r ../backend/requirements.txt
+playwright==1.63.0
